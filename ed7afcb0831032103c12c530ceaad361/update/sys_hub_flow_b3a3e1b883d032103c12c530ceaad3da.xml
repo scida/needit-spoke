@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>false</active>
+        <annotation/>
+        <attributes>labelCacheCleanUpExecuted=true</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <compiler_build/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Samit Thakur Created Test Flow - for the Challenge Exercise</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>scheduled_flow</internal_name>
+        <label_cache>null</label_cache>
+        <latest_snapshot/>
+        <master_snapshot/>
+        <master_snapshot_digest/>
+        <name>Scheduled Flow</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>draft</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-27 18:27:47</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b3a3e1b883d032103c12c530ceaad3da</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_name>Scheduled Flow</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="NeedIt Spoke" source="ed7afcb0831032103c12c530ceaad361">ed7afcb0831032103c12c530ceaad361</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt Spoke">ed7afcb0831032103c12c530ceaad361</sys_scope>
+        <sys_update_name>sys_hub_flow_b3a3e1b883d032103c12c530ceaad3da</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-27 18:30:09</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record display_value="Created 2025-09-27 11:30:00">4434a1f883d032103c12c530ceaad3e4</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=b3a3e1b883d032103c12c530ceaad3da"/>
+    <sys_variable_value action="delete_multiple" query="document_key=b3a3e1b883d032103c12c530ceaad3da"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=b3a3e1b883d032103c12c530ceaad3da"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=b3a3e1b883d032103c12c530ceaad3da^sys_idNOT INf7a3e1b883d032103c12c530ceaad3da"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>b3a3e1b883d032103c12c530ceaad3da</id>
+        <name>Scheduled Flow</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-27 18:27:47</sys_created_on>
+        <sys_id>f7a3e1b883d032103c12c530ceaad3da</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-27 18:27:47</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=f7a3e1b883d032103c12c530ceaad3da"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=b3a3e1b883d032103c12c530ceaad3da"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=b3a3e1b883d032103c12c530ceaad3da"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b3a3e1b883d032103c12c530ceaad3da"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=b3a3e1b883d032103c12c530ceaad3da^sys_idNOT IN50d369b883d032103c12c530ceaad3a9"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Scheduled Flow">b3a3e1b883d032103c12c530ceaad3da</flow>
+        <generation_source/>
+        <name>Weekly</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-27 18:28:23</sys_created_on>
+        <sys_id>50d369b883d032103c12c530ceaad3a9</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-27 18:29:06</sys_updated_on>
+        <trigger_definition display_value="Weekly">cf352104c32222002841b63b12d3ae1f</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/+1TXW/aMBT9K8jPGXKAFpa3qghpUrdKA3UPVRVd4huw6tiZ7UAzxH/fDQlpGKxSpT7sYSgvvh/H5xx8HndMwRIVi9hCZsgCJrVHq0EtyhypulJSYOzrXgZagDe2ZJG3BQYstSZbYJYr8DScgnJUNFagZVHIecA2oAqcl+6LICxC0JBVqA3eoUvH8POYf+IhfT3OI34VcU5dIR0Blw/NEFWStVTCombR41PAcrCE5qu7di3tO6mfLw3LigCMR1cQ8lEyHNCP88FkFC6vh8twIIaA4YS2/nDjlK+/4ElVuztd6hqALx61QNG6c+ahRRD3WpXtxJq01BIyeHHyFzZQFlMkPUljRnuMG6PqcjoFD3OCTnxhW9+MTNDVTghMoVD+tlurB+5zL42uVzws1XHbqCLT32onWAvQ+V8KRyQwr4RW1Bsd6Xxttt+PLGdSH1xpmsokoNoTeG/lsvAVnx1DhRkBxRnkudSrOLdmIw/LxCXrH+zvp8ps6VInV7oPSUW8T75Cf0b16aH8AFZWKr4SDC3vA+ZKd6vAuVctZGL8s6iY1MoaDXFtw759hDOJqnnCLrEy9zd05eb45vfBa4ymUPZM2vuB+HyeJgFlbNJ4WzffGae/pukU9Riq8XmE5gVdWH5AkJLryRtBEsNOkE79uMjYXzKnm6tTjI4hH5Ou0f9w/cvhevoNrv20XaUGAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>weekly</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=b3a3e1b883d032103c12c530ceaad3da"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=b3a3e1b883d032103c12c530ceaad3da"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=b3a3e1b883d032103c12c530ceaad3da"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=b3a3e1b883d032103c12c530ceaad3da"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=b3a3e1b883d032103c12c530ceaad3da"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_b3a3e1b883d032103c12c530ceaad3da"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_b3a3e1b883d032103c12c530ceaad3da"/>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=b3a3e1b883d032103c12c530ceaad3da"/>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=b3a3e1b883d032103c12c530ceaad3da"/>
+</record_update>
